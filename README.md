@@ -132,7 +132,8 @@ Using **OpenRouter**? One key gives you access to Claude, GPT-4, Gemini, Llama, 
    | `CLOUDFLARE_API_TOKEN`    | Cloudflare Dashboard → API Tokens        |
    | `CLOUDFLARE_ACCOUNT_ID`   | Cloudflare Dashboard → Overview          |
    | `TELEGRAM_BOT_TOKEN`      | @BotFather on Telegram                   |
-   | `TELEGRAM_USER_ID`        | Send `/start` to @userinfobot            |
+   | `TELEGRAM_OWNER_ID`       | Send `/start` to @userinfobot            |
+   | `FUNCTION_SECRET`         | Generate a random string                 |
    | `AI_PROVIDER`             | `openai` / `anthropic` / `openrouter`    |
    | `AI_API_KEY`              | Your provider's dashboard                |
 
@@ -171,14 +172,14 @@ turbo dev
 
 The minimum to have a useful, deployable personal tool.
 
-- [ ] **Devcontainer**: Fully configured with Supabase CLI, Node 20, pnpm, Deno, Wrangler
-- [ ] **Turborepo**: Working build/dev pipeline across all apps and packages
+- [x] **Devcontainer**: Fully configured with Supabase CLI, Node 20, pnpm, Deno, Wrangler
+- [x] **Turborepo**: Working build/dev pipeline across all apps and packages
 - [ ] **Supabase project**:
   - [ ] Initial DB schema (users, conversations, messages)
   - [ ] RLS policies (single-user lockdown)
-  - [ ] Edge Function: Telegram webhook handler
+  - [x] Edge Function: Telegram webhook handler
   - [ ] Edge Function: AI chat proxy (multi-provider)
-  - [ ] Telegram bot: receive message → AI response → reply
+  - [x] Telegram bot: receive message → AI response → reply
 - [ ] **Shared package**: AI provider abstraction, DB types, Telegram types
 - [ ] **Web app**: Basic "hello world" deployed to Cloudflare Pages
   - [ ] Supabase Auth (magic link)
