@@ -1,0 +1,68 @@
+{
+  "name": "Supaflare",
+  "dockerComposeFile": [
+    "./docker-compose.yml"
+  ],
+  "service": "app_dev",
+  "workspaceFolder": "/workspace",
+  "containerEnv": {},
+  "mounts": [],
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {"moby": false}
+  },
+  // "postCreateCommand": "./.devcontainer/postCreate.sh",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.profiles.linux": {
+          "Zsh": {
+            "path": "/bin/zsh"
+          }
+        },
+        "terminal.integrated.defaultProfile.linux": "Zsh",
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll.eslint": "explicit",
+          "source.organizeImports": "explicit"
+        },
+        "typescript.preferences.importModuleSpecifier": "relative",
+        "typescript.suggest.autoImports": true,
+        "emmet.includeLanguages": {
+          "javascript": "javascriptreact",
+          "typescript": "typescriptreact"
+        }
+      },
+      "extensions": [
+        "Tyriar.sort-lines",
+        "aaron-bond.better-comments",
+        "ambar.bundle-size",
+        "dbaeumer.vscode-eslint",
+        "eamodio.gitlens",
+        "esbenp.prettier-vscode",
+        "formulahendry.auto-close-tag",
+        "formulahendry.auto-rename-tag",
+        "miguelsolorio.fluent-icons",
+        "miguelsolorio.symbols",
+        "usernamehw.errorlens",
+        "yoavbls.pretty-ts-errors",
+        "denoland.vscode-deno",
+        "Anthropic.claude-code",
+        "tamasfe.even-better-toml"
+      ]
+    }
+  },
+  // "forwardPorts": [3000, 6006],
+  // "portsAttributes": {
+  //   "3000": {
+  //     "label": "Pro App",
+  //     "onAutoForward": "notify"
+  //   },
+  //   "6006": {
+  //     "label": "Storybook",
+  //     "onAutoForward": "openBrowser"
+  //   }
+  // },
+  "remoteUser": "vscode"
+}
