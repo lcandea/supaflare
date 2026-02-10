@@ -1,0 +1,16 @@
+{
+  "name": "supaflare",
+  "version": "1.0.0",
+  "description": "A Supabase + Cloudflare monorepo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.29.2",
+  "devDependencies": {
+    "supabase": "^2.76.6"
+  }
+}

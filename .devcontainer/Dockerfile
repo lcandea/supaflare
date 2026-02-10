@@ -17,6 +17,9 @@ RUN curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash - && \
     sudo apt-get clean && \
     sudo rm -rf /var/lib/apt/lists/*
 
+# Install pnpm
+RUN sudo npm install -g pnpm
+
 # Install Starship prompt
 RUN curl -fsSL https://starship.rs/install.sh | sh -s -- --yes && \
     echo '' >> ~/.zshrc && \

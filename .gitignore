@@ -1,1 +1,37 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.pnpm-store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Turborepo
+.turbo/
+turbo.log
+
+# Deno
 .deno-cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
